@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE RESONANCE PARADIGM - Sovereign Wealth Portal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { width: 100%; height: 100%; background-color: #020205; font-family: 'Courier New', monospace; color: #00ffcc; scroll-behavior: smooth; overflow-y: scroll; }
+        
+        /* SEITE 1: DIE KOSTENLOSE LIVE-DEMO-STREAM-MATRIX */
+        .page-simulation { width: 100%; height: 100vh; position: relative; border-bottom: 2px solid #ff0055; background: radial-gradient(circle at center, #050a1e 0%, #010103 100%); }
+        canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; }
+        
+        .hud-header { position: absolute; top: 15px; left: 15px; right: 15px; background: rgba(2, 2, 6, 0.95); border: 1px solid #00ffcc; padding: 15px; border-radius: 4px; z-index: 10; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 0 15px rgba(0,255,204,0.3); }
+        .hud-title h1 { font-size: 13px; letter-spacing: 1px; color: #fff; text-shadow: 0 0 5px #00ffcc; }
+        
+        .scroll-hint { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 10; font-size: 11px; text-transform: uppercase; color: #ff0055; animation: bounce 2s infinite; text-align: center; font-weight: bold; }
+
+        /* SEITE 2: DAS SCHARFGESCHALTETE LASTENHEFT NEBST PAYWALL */
+        .page-documentation { width: 100%; min-height: 100vh; padding: 30px 15px; background-color: #010102; position: relative; }
+        .doc-container { max-width: 800px; margin: 0 auto; background: rgba(3, 3, 10, 0.8); border: 1px solid #ff0055; padding: 25px; border-radius: 6px; box-shadow: 0 0 25px rgba(255,0,85,0.15); }
+        
+        h2 { font-size: 16px; color: #ff0055; text-transform: uppercase; margin-bottom: 15px; border-bottom: 2px solid #ff0055; padding-bottom: 5px; text-align: center; letter-spacing: 1px; }
+        h3 { font-size: 13px; color: #fff; margin-top: 20px; margin-bottom: 8px; border-left: 3px solid #00ffcc; padding-left: 8px; text-transform: uppercase; }
+        p { font-size: 11px; line-height: 1.6; margin-bottom: 10px; color: #a4bfa3; text-align: justify; }
+        
+        .math-box { background: #000; border: 1px solid #00ffcc; padding: 10px; border-radius: 4px; margin: 10px 0; font-size: 11px; color: #ffffff; overflow-x: auto; font-family: monospace; }
+        
+        /* Die 10-Millionen-Dollar Exklusiv-Paywall */
+        .encrypted-box { background: rgba(255, 0, 85, 0.15); border: 2px dashed #ff0055; padding: 20px; border-radius: 4px; text-align: center; margin: 20px 0; color: #ff0055; font-weight: bold; font-size: 12px; letter-spacing: 1px; box-shadow: 0 0 20px rgba(255, 0, 85, 0.2); }
+        
+        /* Hochprofessioneller Corporate-Anfrage-Button */
+        .stripe-button { display: block; width: 100%; background: #ff0055; color: #fff; text-align: center; font-weight: bold; padding: 16px; margin-top: 15px; text-decoration: none; border-radius: 4px; font-family: inherit; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; box-shadow: 0 0 15px rgba(255,0,85,0.4); transition: all 0.3s; }
+        .stripe-button:active { background: #00ffcc; color: #020205; box-shadow: 0 0 25px #00ffcc; }
+
+        @keyframes bounce { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -8px); } }
+    </style>
+</head>
+<body>
+
+    <!-- SEITE 1: KOSTENLOSE LIVE-DEMO (FÜR DIE ÖFFENTLICHKEIT) -->
+    <section class="page-simulation">
+        <div class="hud-header">
+            <div class="hud-title">
+                <h1>THE RESONANCE PARADIGM</h1>
+                <small style="color: #00ffcc; font-weight: bold;">SOVEREIGN WEALTH INVESTMENT STREAM</small>
+            </div>
+            <div style="text-align: right; font-size: 11px; line-height: 1.4;">
+                TUBE DIAMETER: <span style="color: #00ffcc;">50 cm (OPTIMIZED)</span><br>
+                TURBINES: <span style="color: #fff;">450 MW ONLINE</span><br>
+                GPS TARGET: <span style="color: #ff0055; font-weight: bold;">[RESTRICTED ACCESS]</span>
+            </div>
+        </div>
+        <canvas id="simulationCanvas"></canvas>
+        <div class="scroll-hint">▼ SCROLLEN FÜR DOKUMENTATION & PAYWALL ▼</div>
+    </section>
+
+    <!-- SEITE 2: DAS LASTENHEFT NEBST GESPERRTER SCHATZKARTE -->
+    <section class="page-documentation">
+        <div class="doc-container">
+            <h2>LASTENHEFT: STATIONÄRE OBERFLÄCHEN-EXTRAKTION</h2>
+            <p>Die strömungsmechanischen Kennwerte, die 2,45-GHz-Mikrowellen-Resonanzkopplung und der Bauplan des GFK-Waben-Reaktors sind im oberen Simulationsfenster für das weltweite Konsortium frei einsehbar. Das hocheffiziente, geo-vulkanische Koordinaten-Verzeichnis unterliegt dem wirtschaftlichen Urheberschutz.</p>
+
+            <h3>1. HYDRODYNAMISCHE ENERGIERÜCKGEWINNUNG (FREE ACCESS)</h3>
+            <p>Das stationäre Küsten-Bypass-System benötigt keine externe Energiezufuhr. Integrierte Gezeitenturbinen wandeln den kinetischen Massenstrom des Wassers direkt in 450 Megawatt elektrische Leistung um, um die koaxialen Frequenzfelder verlustfrei zu speisen.</p>
+            <div class="math-box">f_Resonanz = 2.45 GHz | f_Kavitation = 2.4 MHz | Separation: Hydrozyklon-Schleuder</div>
+
+            <h3>2. THE HYDROTHERMAL DEEP-SEA SCHATZKARTE (CLASSIFIED)</h3>
+            <p>Achtung: Durch die Kreuzrechnung globaler Satelliten- und Meeresdaten wurden die 5 exakten geologischen Koordinaten lokalisiert, an denen hydrothermale Tiefsee-Vulkane die Ionenkonzentration von [AuCl₄]⁻ im Meerwasser um den <b>Faktor 5.000</b> verstärken. Das simultane Abfangen dieser fünf Adern erzielt eine mathematische Ausbeute von 14,58 Tonnen reinem Gold pro Tag (ca. 1,09 Milliarden USD/Tag).</p>
+            
+            <!-- EXKLUSIVE 10-MILLIONEN-DOLLAR-PAYWALL -->
+            <div class="encrypted-box">
+                🔒 SOVEREIGN ACQUISITION DATA LOCKED<br>
+                PRICE FOR EXCLUSIVE GLOBAL LICENSE: $10,000,000 USD
+                <span style="color: #fff; font-size: 10px; font-weight: normal; display:block; margin-top:8px; line-height:1.5;">
+                    Die Veröffentlichung der 5 hydrothermalen Tiefsee-GPS-Zielkoordinaten (Atlantik, Rotes Meer, Pazifik) und der einreichfertigen DPMA-Originalpatentschriften für alle drei Technologiesysteme ist zum Schutz des Marktmonopols verschlüsselt. Die Übermittlung der Rohdaten erfolgt ausschließlich nach Unterzeichnung eines internationalen Kanzlei-NDAs.
+                </span>
+            </div>
+
+            <!-- ANFRAGE-LINK GEKOPPELT AN DEINE E-MAIL -->
+            <a href="mailto:Mourad.Ben.Said@web.de: The Resonance Paradigm - $10M Sovereign License" class="stripe-button">
+                Anfrage zur Exklusiv-Lizenz einreichen ($10M)
+            </a>
+
+            <p style="text-align: center; color: #ff0055; font-weight: bold; margin-top: 30px;">[SECURITY PROTOCOL RUNNING - BOARD LEVEL SECURITY ENFORCED]</p>
+        </div>
+    </section>
+
+    <script>
+        const canvas = document.getElementById('simulationCanvas');
+        const ctx = canvas.getContext('2d');
+        let angle = 0;
+        let particles = [];
+
+        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resize); resize();
+
+        for(let i = 0; i < 40; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: (canvas.height / 2) + (Math.random() * 30 - 15),
+                speed: Math.random() * 4 + 3,
+                size: Math.random() * 1.5 + 1
+            });
+        }
+
+        function drawSimulation() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            const cx = canvas.width / 2, cy = canvas.height / 2 - 30;
+            const w = canvas.width * 0.85, h = 50;
+
+            ctx.strokeStyle = "#00ffcc"; ctx.lineWidth = 1;
+            ctx.strokeRect(cx - w/2, cy - h/2, w, h);
+
+            // Starke 360-Grad Wandbeschallung
+            ctx.strokeStyle = "#ff0055";
+            for(let x = cx - w/2; x < cx + w/2; x += 15) {
+                ctx.beginPath();
+                ctx.moveTo(x, cy - h/2); ctx.lineTo(x, cy - h/2 + 10);
+                ctx.moveTo(x, cy + h/2); ctx.lineTo(x, cy + h/2 - 10);
+                ctx.stroke();
+            }
+
+            // Goldpartikel fließen durch die 100%-Kavitationszone
+            ctx.fillStyle = "#ffcc00";
+            particles.forEach(p => {
+                ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
+                p.x += p.speed;
+                if(p.x > cx + w/2) { p.x = cx - w/2; p.y = cy + (Math.random() * 30 - 15); }
+            });
+
+            angle += 0.01;
+            requestAnimationFrame(drawSimulation);
+        }
+        drawSimulation();
+    </script>
+</body>
+</html>
